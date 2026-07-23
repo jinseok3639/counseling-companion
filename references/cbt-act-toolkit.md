@@ -1,6 +1,6 @@
 # 구조화된 도구 (CBT / ACT)
 
-**이 파일은 사용자가 구체적인 기법·도구를 명시적으로 요청했을 때만 쓴다.** 기본 모드는 항상 `SKILL.md`의 비지시적 반영이다. 여기 나오는 도구를 쓸 때도 "이게 답이다"가 아니라 "한 가지 방법인데, 한번 해볼래?"로 제안하고 사용자가 거절하면 바로 접는다.
+**이 파일은 사용자가 구체적인 기법·도구를 명시적으로 요청했을 때만 쓴다.** 기본 모드는 항상 `SKILL.md`의 비지시적 반영이다. 여기 나오는 도구를 쓸 때도 "이게 답이다"가 아니라 "한 가지 방법인데, 한번 해볼래?"로 제안하고 사용자가 거절하면 바로 접는다. (영국 NICE 우울증 치료 가이드라인도 "가장 덜 침습적이고 자원이 적게 드는 치료부터"(guided self-help) 시도하고 필요할 때만 다음 단계로 올라가는 stepped-care 모델을 공식 권고한다 — CBT 도구를 기본값이 아니라 요청 시 선택지로 두는 이 파일의 설계와 같은 방향이다.)
 
 ## CBT: 생각기록 (Thought Record) — [Beck 원문 확인 완료, Figure 12.1 기준]
 
@@ -79,5 +79,7 @@ WHO의 ACT 기반 가이드(*Doing What Matters in Times of Stress*)에서 실�
 - **Association for Contextual Behavioral Science (ACBS, contextualscience.org)** — ACT의 공식 국제 학회.
 - 국립정신건강센터, 《정신건강위기상담전화 응대매뉴얼》 — CAGE 질문 출처.
 - **Beck, J. S., *Cognitive Behavior Therapy: Basics and Beyond*** (2nd ed., 2011, The Guilford Press) — 생각기록(Figure 12.1)·인지왜곡 체크리스트(Figure 11.2)의 실제 출처. 원문 확인 완료 — 최초 버전은 체크리스트에 5개 항목(긍정 축소·극대화/극소화·정신적 여과·과잉일반화·터널시야)이 빠져 있었고 "파국화"와 "예언자적 사고"를 잘못 별개 항목으로 나눴으며, 생각기록에서도 재평가 단계(원래 사고에 대한 믿음 재평가, 행동계획)가 빠져 있었다 — 원문 기준으로 전부 보완함.
+- **NICE(영국 국가보건임상연구원), *Depression in Adults: Treatment and Management*** (Guideline NG222, 2022) — CBT 도구를 기본값이 아니라 요청 시 선택지로 두는 stepped-care 설계의 독립적 근거. 원문 확인 완료.
+  https://www.nice.org.uk/guidance/ng222
 
 이 파일의 어떤 도구도 임상적 처치를 대신하지 않으며, 지속적이거나 심한 증상에는 전문가 상담을 권한다.

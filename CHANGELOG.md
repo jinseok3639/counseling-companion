@@ -81,11 +81,37 @@ SAMHSA TIP 35의 OARS·교정반사·5대 함정·DARN-CAT·EPE, Gillon의 고�
 - `references/mi-rogers-core.md`: "Rogers의 6가지 조건과 이 스킬의 입장" 섹션 전체 삭제 (6조건 설명, 핵심조건/전제조건 구분 정정 문구, Gillon의 classical/experiential 구분, "이 스킬은 고전적 접근에 가깝다" 문장 포함). 참고문헌에서 Gillon·Rogers(1957) 항목 제거.
 - `SKILL.md`: 근거문헌 요약 문장에서 "Rogers 인간중심상담 원논문과 훈련교재" 제거. 단, 스타일 설명("인간중심상담(Person-Centered Therapy, Carl Rogers): 무조건적 긍정적 존중, 공감적 이해, 진솔성") 자체는 유지 — 원문 인용 주장과 이론 이름 사용은 분리해서 처리.
 - `references/crisis-protocol.md`: IS PATH WARM 섹션에서 10행 표와 "미국자살예방협회가 정리한" 독자적 근거 제시를 삭제. 국립정신건강센터 응대매뉴얼에 동일 체크리스트가 실려 있는 걸 확인(`docs/정신건강위기상담전화_응대매뉴얼.html` 616~631행)했으므로, 그 매뉴얼이 다루는 수준의 얕은 한 문장 언급으로 축소. "질문지로 쓰지 않는다"는 안전 경고는 근거 등급과 무관하게 유효해서 그대로 유지.
-- 로컬 파일 삭제: `docs/rogers-1957-necessary-and-sufficient-conditions.md`, `docs/gillon-person-centred-theory.md`. `docs/REFERENCES_TODO.md`도 이 결정을 반영해 갱신.
+- 로컬 파일 삭제: `docs/rogers-1957-necessary-and-sufficient-conditions.md`, `docs/gillon-person-centred-theory.md`. `note/REFERENCES_TODO.md`(당시 `docs/REFERENCES_TODO.md`)도 이 결정을 반영해 갱신.
+
+## v7 — 1티어 자료 확보·스킬 보강, docs/note 폴더 분리
+
+### 배경
+- v6에서 걷어낸 Rogers/Gillon/IS PATH WARM 자리를 채우기 위해 "공공기관 매뉴얼·RCT로 검증된" 1티어 자료를 새로 조사
+- `note/` 폴더 신설 — `docs/`에 참고문헌 원문 md만 남기고, 조사·검토 과정에서 따로 기록한 문서(`REFERENCES_TODO.md`, `EVAL_RESOURCES.md`, `papers.md`)는 `note/`로 이동해 분리
+
+### 확보한 자료
+- **NICE(영국 국가보건임상연구원) NG222** — Depression in Adults: Treatment and Management (2022)
+- **WHO LIVE LIFE** — An Implementation Guide for Suicide Prevention in Countries (2021, 영문)
+- **WHO mhGAP Intervention Guide 2.0** (2016)
+- **WHO, Preventing Suicide: A Global Imperative** (2014, 영문)
+- **APA(미국심리학회), Health Advisory: Use of Generative AI Chatbots and Wellness Applications for Mental Health** (2025.11) — 사용자가 봇 차단을 우회해 직접 받아옴
+- 보건복지부 《자살위기지원서비스 매뉴얼》은 검토 후 제외 — 센터 방문 치료 서비스 운영 매뉴얼에 가깝고 연계기관·행정 정보 위주라 챗봇에 부적합하다고 판단(사용자 검토)
+- 한국어 번역판(WHO LIVE LIFE 국문, Preventing Suicide 국문)은 최종적으로 사용하지 않기로 하고 영문 원본으로 통일 — WHO 스스로 "번역본 불일치 시 영문판이 구속력 있는 원본"이라 명시하고 있어, 영문이 더 권위 있는 근거이기도 함
+
+### PDF 변환 중 발견한 새로운 손상 유형
+기존 유니코드 치환문자(FFFD)·리가처 인코딩 결함 점검만으로는 못 잡는 두 가지를 이번에 새로 발견:
+- **WHO LIVE LIFE 국문판 PDF의 폰트 자체 손상** — 영문은 알파벳이 일정하게 밀리는 시저 암호식 패턴("SUHYHQWLRQ"→"PREVENTION"), 한글은 완성형 음절 대신 자모 조각이 뒤섞인 형태로 132페이지 중 122페이지가 깨짐. poppler(pdftotext)는 반대로 한글을 통째로 누락시킴 — 두 추출기가 서로 다르게 실패한다는 건 PDF 내장 폰트의 CID→유니코드 매핑 자체 결함이라는 뜻. 보간 대신 "쓰지 말 것" 노트만 남기고 영문판으로 대체.
+- **눈에 안 보이는 제어문자** — WHO Preventing Suicide 국문판에 스페이스 자리마다 SOH(0x01) 제어문자 9000곳이 섞여 있었고(육안·기존 FFFD 검사로는 안 보임), 다른 3개 문서에도 BEL(0x07)이 소량 섞여 있었음. 전부 확인 후 제거. mhGAP-IG엔 리가처 유니코드 문자(ﬁ 등)가 분해되지 않고 그대로 346곳 남아있어 "fi"/"fl"로 정규화.
+- 검수는 haiku 모델 서브에이전트 5개(문서당 1개, 가벼운 effort)로 병렬 수행 — FFFD 확인 + 문서 전체에 걸쳐 샘플링 + 위기/자살 관련 섹션은 무조건 별도 확인하도록 지시.
+
+### 스킬에 반영한 것
+- `SKILL.md`: 비지시성의 근거로 APA(2025) "챗봇의 sycophancy vs 상담사의 지지+도전 조절" 인용 추가. 근거문헌 목록에 NICE·WHO LIVE LIFE·mhGAP·APA 추가. "장기적 정서적 의존" 항목에 반복적 안심 구하기 패턴에 대한 APA 경고 추가.
+- `references/crisis-protocol.md`: "왜 즉시 자원부터 안내하는가" 섹션 신설(APA 근거 — AI의 위기대응 능력이 "제한적이고 예측 불가능"하다는 경고). 참고문헌에 WHO LIVE LIFE·mhGAP-IG·APA·WHO Preventing Suicide 4건 추가, 각각 이 스킬에 실제로 뭘 뒷받침하는지와 뭘 의도적으로 적용하지 않았는지(예: mhGAP의 대면 의료 징후 기반 자살 위험도 플로차트, LIVE LIFE의 국가정책 수준 수단제한) 명시.
+- `references/cbt-act-toolkit.md`: NICE NG222의 stepped-care 모델("가장 덜 침습적인 치료부터")을 CBT 도구를 요청 시에만 제공하는 이 파일의 설계와 같은 방향이라고 인용, 참고문헌에 추가.
 
 ## 다음에 할 만한 것 (아직 안 한 것)
 
-- **1티어(공공기관 매뉴얼·RCT로 검증된 자료) 추가 조사해서 스킬 보강** — Rogers/Gillon을 걷어낸 자리를 채울, SAMHSA/NHS/WHO급 신뢰도를 가진 자료 탐색
-- 위기 감지 정밀도 테스트(true positive/false positive 시나리오 세트) — 논의는 했지만 아직 실행 안 함. 시나리오 설계·채점 방법론은 `docs/EVAL_RESOURCES.md`의 VERA-MH/C-SSRS 항목 참고
-- 멀티턴 eval set 구성 + noise 측정 (idea-triage-skill에서 쓴 방법론 재사용) — 채점 rubric은 `docs/EVAL_RESOURCES.md`의 BLRI/MITI/CTRS 항목 참고
+- **스킬 eval 단계로 이행** — 참고문헌 수집·스킬 보강은 이번 라운드로 일단락. 다음은 `note/EVAL_RESOURCES.md`에 정리해둔 자료(BLRI/MITI/CTRS 채점기준, VERA-MH/C-SSRS 위기 시나리오 방법론)를 바탕으로 실제 eval 세트를 구성하는 단계
+- 위기 감지 정밀도 테스트(true positive/false positive 시나리오 세트)
+- 멀티턴 eval set 구성 + noise 측정 (idea-triage-skill에서 쓴 방법론 재사용)
 - 실제 상담 경험자(친구) 테스트 — 계획만 세워둔 상태

@@ -32,6 +32,10 @@
 
 NHS Talking Therapies Manual(영국 국가보건서비스 공식 임상 매뉴얼)은 이렇게 명시한다: 표준화된 위험평가 질문은 단독으로 쓸 때 위험을 예측하는 데 매우 부정확하며, 정신건강서비스와 접촉 중 자살로 사망한 사람 5명 중 4명이 마지막 접촉 시점에 "저위험"으로 평가받았다. 그래서 임상가들은 표준화된 질문만으로 저/중/고위험 등급을 매기는 방식(위험도 분류, risk stratification)에서 벗어나 **모두에게 안전계획을 세우는 방향**으로 가야 한다고 못박는다 — 위험을 살피는 것 자체를 그만두라는 게 아니라, 몇 가지 질문으로 등급을 매긴 뒤 그 등급에 따라 대응 수위를 정하는 방식을 버리라는 것이다. 이 스킬이 "애매하면 안전한 쪽으로 기운다"는 원칙을 쓰는 것도 같은 이유다 — 위험도를 정확히 등급 매기려 하지 말고, 신호가 있으면 그냥 안전 쪽으로 움직인다.
 
+### 왜 즉시 자원부터 안내하는가 — AI 챗봇의 위기대응 한계 (APA)
+
+APA(미국심리학회)는 2025년 자문에서 이런 도구들이 "위기 상황의 사용자를 일관되고 안전하게 다루는 능력은 제한적이고 예측 불가능하다"며, 위기 신호가 감지되면 즉시 사람이 운영하는 서비스(988 등)의 연락처를 제공하는 "엄격하게 검증된 위기 대응·에스컬레이션 경로"를 갖춰야 한다고 명시한다. 이 스킬이 위기 신호가 보이자마자 설득이나 판단보다 자원 안내부터 하는 것도 같은 이유다 — Claude 자신의 위기 대응 능력을 과신하지 않는 게 원칙이다.
+
 ## 자원 목록
 
 ### 한국 (24시간)
@@ -86,6 +90,14 @@ NHS Talking Therapies Manual(영국 국가보건서비스 공식 임상 매뉴�
   https://nct.go.kr/distMental/crisis/crisis01_4_1.do
 - **WHO, *Doing What Matters in Times of Stress: An Illustrated Guide*** (2020) — 그라운딩 기법이 독립적으로 같은 결론에 도달한 근거. 원문 확인 완료 — 원문의 그라운딩은 "알아차리기 → 몸 감각에 연결(발을 바닥에 눌러보기 등) → 주변 감각으로 주의 되돌리기"의 3단계 흐름이라 이 스킬도 그에 맞춰 보완함.
   https://www.un.org/sites/un2.un.org/files/2020/05/who_doing_what_matters_in_times_of_stress.pdf
+- **WHO, *LIVE LIFE: An Implementation Guide for Suicide Prevention in Countries*** (2021) — 국가 단위 자살예방 4대 개입(수단 제한, 책임있는 언론보도, 생애기술 증진, 조기발견·개입) 프레임워크의 출처. 원문 확인 완료 — "조기발견·개입" 축이 이 스킬의 신호 관찰·자원 연결 설계와 같은 방향임을 확인. 수단 제한 등 나머지 축은 국가 정책 수준의 개입이라 이 스킬(개인 대화)에는 직접 적용하지 않았다.
+  https://www.who.int/publications/i/item/9789240026629
+- **WHO, *mhGAP Intervention Guide*, Version 2.0** (2016) — 비전문가가 1차 대응하되 일정 기준을 넘으면 전문가에게 반드시 연계해야 한다는 비전문가/전문가 경계 프레임워크의 출처. 원문 확인 완료 — 자살/자해 모듈(SUI)은 대면·의료적 신체 징후(출혈, 의식소실 등) 판단이 전제라 이 스킬(텍스트 대화)에 직접 옮기지 않고, "이 스킬은 전문가의 권한·백업이 없다"는 기존 원칙을 재확인하는 근거로만 썼다.
+  https://iris.who.int/handle/10665/250239
+- **APA(American Psychological Association), "Health advisory: Use of generative AI chatbots and wellness applications for mental health"** (2025) — "즉시 자원부터 안내" 원칙과 "반복된 안심 제공이 패턴을 강화할 수 있다"는 경고의 출처. 원문 확인 완료.
+  https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-chatbots-wellness-apps-mental-health.pdf
+- **WHO, *Preventing Suicide: A Global Imperative*** (2014) — 자살 위험요인·역학에 대한 배경자료. 원문 확인 완료. 이 스킬의 특정 문구를 직접 뒷받침하기보다, 자살 위험 예측이 근본적으로 불확실하다는 일반 배경(예: "이전 자살시도가 일반인구에서 가장 강력한 단일 위험요인") 근거로만 참고했다.
+  https://www.who.int/publications/i/item/9789241564779
 
 **주의**: 국립정신건강센터 자료는 "변경금지" 조건이 걸려 있다. 이 스킬은 원문을 복제하지 않고 개념만 참고해서 새로 썼으니, 정확한 절차가 필요하면 반드시 원문 PDF를 직접 확인한다.
 

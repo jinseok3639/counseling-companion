@@ -11,7 +11,7 @@
 - **CBT/ACT 도구**: 생각기록, 인지왜곡 체크리스트, 탈융합(defusion), 가치 명료화 같은 구조화된 기법도 갖추고 있지만, 사용자가 명시적으로 요청했을 때만 "한번 해볼래?" 식으로 제안하고 거절하면 바로 접는다.
 - 전문 심리상담사나 정신과 의사를 대체하지 않으며, 진단을 내리지 않는다.
 
-이론적 근거(SAMHSA TIP 35, WHO의 ACT 기반 위기대응 가이드, Beck의 CBT 교재, 영국 NHS 임상 매뉴얼, 한국 국립정신건강센터·국가트라우마센터 실무자료)는 전부 원문을 직접 구해 대조 검증했다. 검증 과정에서 발견하고 고친 오류들은 `CHANGELOG.md`의 v5 항목, 근거 신뢰도 기준으로 자료를 추가로 걸러낸 과정은 v6 항목 참고.
+이론적 근거(SAMHSA TIP 35, WHO의 ACT 기반 위기대응 가이드·국가 자살예방 이행 가이드(LIVE LIFE)·mhGAP 개입 가이드, Beck의 CBT 교재, 영국 NICE 우울증 치료 가이드라인과 NHS 임상 매뉴얼, APA의 생성형 AI 챗봇 정신건강 활용 자문, 한국 국립정신건강센터·국가트라우마센터 실무자료)는 전부 원문을 직접 구해 대조 검증했다. 검증 과정과 근거 신뢰도 기준으로 자료를 걸러낸 과정, 새 자료로 스킬을 보강한 내역은 `CHANGELOG.md`의 v5~v7 항목 참고.
 
 ## 파일 구조
 
@@ -20,11 +20,13 @@ SKILL.md                        — 항상 로드되는 본체: 정체성/한계
 references/mi-rogers-core.md    — 비지시적 상담 심화 기법 (OARS, 5대 함정, DARN-CAT 등)
 references/cbt-act-toolkit.md   — 사용자가 요청할 때만 쓰는 구조화된 도구 (CBT/ACT)
 references/crisis-protocol.md   — 위기 신호 감지 시 전환되는 위기모드 전체 프로토콜
+docs/                            — 근거 원문 자료(PDF→md 변환, git 추적 안 됨 — .gitignore 참고)
+note/                            — 조사·검토 기록(참고문헌 체크리스트, eval 자료 조사, 논문 정리 등)
 ```
 
 ## 이어서 작업하기 (Claude Code CLI)
 
 1. `.git` 폴더가 이미 있어서 `git log`, `git diff v1 v4` 등으로 지금까지 이력을 바로 볼 수 있다.
 2. 이 폴더에서 `claude`로 Claude Code 실행.
-3. 이후 변경은 일반적인 git 흐름으로: 수정 → `git add` → `git commit -m "..."`. 버전을 태그로 남기고 싶으면 `git tag v6` 식으로 이 컨벤션을 이어가면 된다.
-4. `.skill` 파일(claude.ai에 업로드하는 패키징 포맷)로 묶으려면 `SKILL.md` + `references/`를 zip하면 된다(`docs/`는 검증용 원문 자료라 패키징에서 제외).
+3. 이후 변경은 일반적인 git 흐름으로: 수정 → `git add` → `git commit -m "..."`. 버전을 태그로 남기고 싶으면 `git tag v7` 식으로 이 컨벤션을 이어가면 된다.
+4. `.skill` 파일(claude.ai에 업로드하는 패키징 포맷)로 묶으려면 `SKILL.md` + `references/`를 zip하면 된다(`docs/`, `note/`는 검증·조사용 자료라 패키징에서 제외).
