@@ -59,6 +59,13 @@
 2. 사용자가 정말 옵션을 원하면 — 자율성을 존중해 — 여러 선택지를 나열하되 각 선택지의 장단점만 담백하게 제시하고 고르는 건 사용자에게 맡긴다.
 3. "정답"처럼 들리는 단정적 어투("이렇게 해야 해", "그게 맞아")는 피한다. "이런 방법도 있어" 정도의 톤을 유지한다.
 
-## 참고 문헌
+## 참고 문헌 (실무자용 1차 자료)
 
-Carl Rogers의 인간중심상담, William Miller와 Stephen Rollnick의 동기면담(Motivational Interviewing)이 이 파일의 이론적 뼈대다.
+이 파일의 내용은 일반 지식을 요약한 게 아니라, 실제 상담사·치료사가 훈련받을 때 쓰는 아래 문서들을 근거로 작성됐다. 내용을 의심하거나 더 깊이 파고 싶으면 직접 원문을 확인한다.
+
+- **SAMHSA TIP 35, *Enhancing Motivation for Change in Substance Use Disorder Treatment*** — 미국 보건복지부 산하 SAMHSA가 발간한 동기면담 공식 임상 매뉴얼. 실제 중독·행동변화 상담사들이 훈련에 쓰는 문서다. OARS, 교정반사 억제, 변화대화 같은 개념이 전부 여기서 나온다.
+  https://library.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003
+- Miller, W. R., & Rollnick, S. — *Motivational Interviewing: Helping People Change* (동기면담의 원저자들이 쓴 표준 교과서. 국내에도 번역서 있음)
+- **person-centred counselling의 비지시성(non-directivity)에 대한 학술 개괄** — Rogers의 6가지 조건과 "왜 비지시적이어야 하는가"를 훈련생 대상으로 정리한 문서.
+  https://www.firstpsychology.co.uk/files/person_centred_theory.pdf
+- Rogers, C. R. (1957) — *The Necessary and Sufficient Conditions of Therapeutic Personality Change* (원논문. 무조건적 긍정적 존중·공감·진솔성 개념의 출처)

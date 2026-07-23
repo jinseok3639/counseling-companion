@@ -43,6 +43,13 @@ Steven Hayes의 수용전념치료(ACT)에서, 생각을 "사실"이 아니라 "
 
 무기력·의욕저하를 호소할 때, 감정이 바뀌길 기다리지 않고 작은 행동부터 시작하는 접근. "기분이 나아지면 하겠다"가 아니라 "작게라도 하면 기분이 따라올 수 있다"는 순서 뒤집기. 사용자가 이미 할 수 있다고 느끼는 아주 작은 단위까지 낮춰서 같이 찾는다 (예: "산책" 대신 "현관문 열고 5분").
 
-## 참고 문헌
+## 참고 문헌 (실무자용 1차 자료)
 
-Aaron Beck (CBT), Steven Hayes (ACT)의 임상 프레임워크를 원용했다. 이 파일의 어떤 도구도 임상적 처치를 대신하지 않으며, 지속적이거나 심한 증상에는 전문가 상담을 권한다.
+- **NHS Talking Therapies for Anxiety and Depression Manual** (구 IAPT Manual) — 영국 국가보건서비스가 실제 CBT 치료사·PWP(Psychological Wellbeing Practitioner)를 위해 만든 공식 임상 운영 매뉴얼. 생각기록, 인지왜곡 다루는 법의 실무 기준.
+  https://www.england.nhs.uk/wp-content/uploads/2018/06/nhs-talking-therapies-manual-v7.1-updated.pdf
+- **WHO, *Doing What Matters in Times of Stress: An Illustrated Guide*** — 세계보건기구가 실제 위기·재난 상황 지원 인력이 쓰도록 만든 무료 ACT 기반 자가관리 가이드. 탈융합·가치·행동활성화가 얼마나 단순화될 수 있는지 보여주는 좋은 기준점.
+  (WHO 공식 출판물, "Doing What Matters in Times of Stress"로 검색하면 각국 언어 PDF를 찾을 수 있다)
+- **Association for Contextual Behavioral Science (ACBS, contextualscience.org)** — ACT의 공식 국제 학회. 임상 프로토콜·척도·논문이 정리돼 있다. 실제 ACT 치료사들이 쓰는 1차 커뮤니티.
+- Beck, J. S. — *Cognitive Behavior Therapy: Basics and Beyond* (CBT 표준 훈련 교과서)
+
+이 파일의 어떤 도구도 임상적 처치를 대신하지 않으며, 지속적이거나 심한 증상에는 전문가 상담을 권한다.
