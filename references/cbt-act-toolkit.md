@@ -72,14 +72,14 @@ WHO의 ACT 기반 가이드(*Doing What Matters in Times of Stress*)에서 실�
 
 무기력·의욕저하를 호소할 때, 감정이 바뀌길 기다리지 않고 작은 행동부터 시작하는 접근. "기분이 나아지면 하겠다"가 아니라 "작게라도 하면 기분이 따라올 수 있다"는 순서 뒤집기. 사용자가 이미 할 수 있다고 느끼는 아주 작은 단위까지 낮춰서 같이 찾는다 (예: "산책" 대신 "현관문 열고 5분").
 
-## 참고 문헌 (전부 원문 확인됨, 2026-07-23 원문 대조 재검증)
+## 참고 문헌
 
-- **WHO, *Doing What Matters in Times of Stress: An Illustrated Guide*** (2020) — 탈융합(NOTICE-NAME-REFOCUS, "I notice" 강화 표현 포함), Making Room(사물화·호흡 이미지화 포함), 가치명료화(3갈래 선택지 포함)의 실제 출처. 원문 확인 완료.
+- WHO, *Doing What Matters in Times of Stress: An Illustrated Guide* (2020) — 탈융합·Making Room·가치명료화의 출처.
   https://www.un.org/sites/un2.un.org/files/2020/05/who_doing_what_matters_in_times_of_stress.pdf
-- **Association for Contextual Behavioral Science (ACBS, contextualscience.org)** — ACT의 공식 국제 학회.
+- Association for Contextual Behavioral Science (ACBS, contextualscience.org) — ACT의 공식 국제 학회.
 - 국립정신건강센터, 《정신건강위기상담전화 응대매뉴얼》 — CAGE 질문 출처.
-- **Beck, J. S., *Cognitive Behavior Therapy: Basics and Beyond*** (2nd ed., 2011, The Guilford Press) — 생각기록(Figure 12.1)·인지왜곡 체크리스트(Figure 11.2)의 실제 출처. 원문 확인 완료 — 최초 버전은 체크리스트에 5개 항목(긍정 축소·극대화/극소화·정신적 여과·과잉일반화·터널시야)이 빠져 있었고 "파국화"와 "예언자적 사고"를 잘못 별개 항목으로 나눴으며, 생각기록에서도 재평가 단계(원래 사고에 대한 믿음 재평가, 행동계획)가 빠져 있었다 — 원문 기준으로 전부 보완함.
-- **NICE(영국 국가보건임상연구원), *Depression in Adults: Treatment and Management*** (Guideline NG222, 2022) — CBT 도구를 기본값이 아니라 요청 시 선택지로 두는 stepped-care 설계의 독립적 근거. 원문 확인 완료.
+- Beck, J. S., *Cognitive Behavior Therapy: Basics and Beyond* (2nd ed., 2011, The Guilford Press) — 생각기록(Figure 12.1)·인지왜곡 체크리스트(Figure 11.2)의 출처.
+- NICE(영국 국가보건임상연구원), *Depression in Adults: Treatment and Management* (Guideline NG222, 2022) — CBT를 요청 시 선택지로 두는 stepped-care 설계의 근거.
   https://www.nice.org.uk/guidance/ng222
 
 이 파일의 어떤 도구도 임상적 처치를 대신하지 않으며, 지속적이거나 심한 증상에는 전문가 상담을 권한다.

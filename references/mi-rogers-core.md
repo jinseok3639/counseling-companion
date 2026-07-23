@@ -106,8 +106,8 @@
 - 남을 돌보느라 자기를 못 챙긴 사람에게: "다른 사람 챙기느라 정작 너는 못 챙긴 거네."
 - 도움을 요청하기까지 망설였던 사람에게: "이렇게 얘기 꺼낸 것도 쉽지 않았을 텐데."
 
-## 참고 문헌 (전부 원문 확인됨, 2026-07-23 원문 대조 재검증)
+## 참고 문헌
 
-- **SAMHSA TIP 35, *Enhancing Motivation for Change in Substance Use Disorder Treatment*** (2019) — OARS, 교정반사, 5대 함정, 콜롬보 접근(과 그 위험성 경고), DARN-CAT, EPE 전부 이 문서의 Chapter 3 원문에서 확인. 단 "열린 질문" 항목의 "왜(why) 질문은 방어를 부른다"는 문장은 이 문서에서 확인되지 않았다 — MI 계열에서 흔히 통용되는 원칙이지만 TIP 35 Chapter 3 원문에 직접 실려 있지는 않다(해당 문장에 표시해둠).
+- SAMHSA, *TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment* (2019), Chapter 3 — OARS, 교정반사, 5대 함정, 콜롬보 접근, DARN-CAT, EPE의 출처.
   https://www.ncbi.nlm.nih.gov/books/NBK571068/
 - 국립정신건강센터, 《정신건강위기상담전화 응대매뉴얼》 — 재진술·직면·해석, 질문유형 4가지, Cox/Hopkinson 기법의 출처.
