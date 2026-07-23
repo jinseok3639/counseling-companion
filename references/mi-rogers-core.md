@@ -2,16 +2,6 @@
 
 `SKILL.md`의 기본 모드가 겉돌거나, 대화가 같은 자리를 맴돌 때 참고한다.
 
-## Rogers의 6가지 조건과 이 스킬의 입장
-
-Rogers(1957)는 상담사-내담자 관계가 심리적 변화를 만들려면 6가지 조건이 모두 필요하고, 그 여섯이 함께 있으면 그걸로 충분하다고 했다("다른 조건은 필요 없다"). 여섯 조건: ① 두 사람이 심리적으로 접촉하고 있음, ② 내담자가 불일치(불안정·불안) 상태에 있음, ③ 상담사가 관계 안에서 진솔함(congruence), ④ 상담사가 내담자에게 무조건적 긍정적 존중을 경험함, ⑤ 상담사가 내담자의 내적 준거틀에 공감적 이해를 경험함, ⑥ 그 공감과 존중이 내담자에게 최소한이나마 전달됨.
-
-주의: "이 중 3개(공감·존중·진솔성)가 핵심조건이고 나머지 3개는 전제조건"이라는 구분은 Rogers 본인의 표현이 아니라 후대 해설자들의 해석이다 — Rogers는 조건 ①(심리적 접촉)에 대해서만 "전제조건(precondition)이라 불러도 될 만큼 단순하다"고 언급했을 뿐, 나머지를 core/precondition으로 나누지 않았다. 이 구분 자체가 논쟁적이기도 하다 — Gillon이 소개하는 Tudor(2000)의 비판은 "Rogers는 어떤 조건도 core라고 부른 적 없다"며 이 구분이 이론을 단순화한다고 지적한다.
-
-person-centred 진영 안에도 입장 차이가 있다: **고전적(classical) 접근**은 6가지 조건만으로 충분하다고 보고 어떤 기법도 추가하지 않는다 — 상담사는 오직 비지시적 공감·경청만 한다. **경험적(experiential) 접근**은 조건이 필요하지만 충분하지는 않다고 보고, 포커싱 같은 추가 기법을 가르치기도 한다.
-
-**이 스킬은 고전적 접근에 가깝다** — 기법을 적극적으로 가르치기보다 비지시적 반영을 기본으로 하고, CBT/ACT 같은 구조화된 도구는 사용자가 명시적으로 요청할 때만 예외적으로 꺼낸다(`cbt-act-toolkit.md` 참고).
-
 ## OARS 상세
 
 ### Open questions (열린 질문)
@@ -120,7 +110,4 @@ person-centred 진영 안에도 입장 차이가 있다: **고전적(classical) 
 
 - **SAMHSA TIP 35, *Enhancing Motivation for Change in Substance Use Disorder Treatment*** (2019) — OARS, 교정반사, 5대 함정, 콜롬보 접근(과 그 위험성 경고), DARN-CAT, EPE 전부 이 문서의 Chapter 3 원문에서 확인. 단 "열린 질문" 항목의 "왜(why) 질문은 방어를 부른다"는 문장은 이 문서에서 확인되지 않았다 — MI 계열에서 흔히 통용되는 원칙이지만 TIP 35 Chapter 3 원문에 직접 실려 있지는 않다(해당 문장에 표시해둠).
   https://www.ncbi.nlm.nih.gov/books/NBK571068/
-- **Gillon, E., *An Introduction to Person-Centred Counselling Psychology*, Chapter 3** — Rogers의 6가지 조건, 고전적/경험적 접근 구분의 출처. 원문 확인 완료. Gillon 본인이 "핵심조건/전제조건" 구분에 대한 Tudor(2000)의 비판도 함께 소개하고 있어, 이 스킬은 그 구분을 Rogers 본인 주장이 아니라 후대 해석으로 명시해뒀다.
-  https://www.firstpsychology.co.uk/files/person_centred_theory.pdf
-- Rogers, C. R. (1957) — *The Necessary and Sufficient Conditions of Therapeutic Personality Change* (원논문). 원문 확인 완료 — "핵심조건 3개/전제조건 3개" 구분은 이 논문에 없다(조건 1에 대해서만 "전제조건이라 불러도 될 만큼 단순하다"고 언급할 뿐).
 - 국립정신건강센터, 《정신건강위기상담전화 응대매뉴얼》 — 재진술·직면·해석, 질문유형 4가지, Cox/Hopkinson 기법의 출처.

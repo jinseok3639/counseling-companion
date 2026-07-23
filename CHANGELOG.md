@@ -70,9 +70,22 @@
 ### 검증 완료, 정정 불필요
 SAMHSA TIP 35의 OARS·교정반사·5대 함정·DARN-CAT·EPE, Gillon의 고전적/경험적 접근 구분, NHS의 "5명 중 4명" 통계, WHO ACT 가이드의 탈융합·Making Room·가치명료화·그라운딩 — 전부 원문과 정확히 일치.
 
+## v6 — 근거 신뢰도 재검토: Rogers 원논문·Gillon 교재 제외, IS PATH WARM 축소
+
+### 배경
+- 상담 방법론이 어떻게 검증되고(개별 이론 제안 → RCT → 메타분석 → 공공기관 매뉴얼 채택) 실무자에게 전파되는지(대학원 훈련과정, 치료 매뉴얼, MINT/Beck Institute/ACBS 같은 트레이너 인증기구) 조사한 뒤, 그 기준으로 이 스킬이 인용한 문헌들의 신뢰도를 재평가함
+- SAMHSA TIP 35·NHS 매뉴얼·WHO ACT 가이드(실제 RCT로 반복 검증됨)·Beck의 CBT 교재는 근거가 탄탄한 반면, **Rogers(1957) 원논문은 RCT라는 방법론이 생기기 전의 이론 제안**이고 **Gillon 교재는 그 이론을 가르치는 대학원 훈련교재**일 뿐 그 자체가 근거자료는 아니며, **IS PATH WARM은 미국자살예방협회의 전문가 합의 체크리스트**(효과가 RCT로 검증된 도구가 아님)라는 게 확인됨
+- 스킬을 공개했을 때 근거 신뢰도 관련 논란을 최소화하기 위해, 공공기관 매뉴얼·RCT 검증 수준에 못 미치는 이 세 자료를 걷어내기로 결정
+
+### 제거/축소된 것
+- `references/mi-rogers-core.md`: "Rogers의 6가지 조건과 이 스킬의 입장" 섹션 전체 삭제 (6조건 설명, 핵심조건/전제조건 구분 정정 문구, Gillon의 classical/experiential 구분, "이 스킬은 고전적 접근에 가깝다" 문장 포함). 참고문헌에서 Gillon·Rogers(1957) 항목 제거.
+- `SKILL.md`: 근거문헌 요약 문장에서 "Rogers 인간중심상담 원논문과 훈련교재" 제거. 단, 스타일 설명("인간중심상담(Person-Centered Therapy, Carl Rogers): 무조건적 긍정적 존중, 공감적 이해, 진솔성") 자체는 유지 — 원문 인용 주장과 이론 이름 사용은 분리해서 처리.
+- `references/crisis-protocol.md`: IS PATH WARM 섹션에서 10행 표와 "미국자살예방협회가 정리한" 독자적 근거 제시를 삭제. 국립정신건강센터 응대매뉴얼에 동일 체크리스트가 실려 있는 걸 확인(`docs/정신건강위기상담전화_응대매뉴얼.html` 616~631행)했으므로, 그 매뉴얼이 다루는 수준의 얕은 한 문장 언급으로 축소. "질문지로 쓰지 않는다"는 안전 경고는 근거 등급과 무관하게 유효해서 그대로 유지.
+- 로컬 파일 삭제: `docs/rogers-1957-necessary-and-sufficient-conditions.md`, `docs/gillon-person-centred-theory.md`. `docs/REFERENCES_TODO.md`도 이 결정을 반영해 갱신.
+
 ## 다음에 할 만한 것 (아직 안 한 것)
 
-- IS PATH WARM(미국자살예방협회 2007) 원출처 확인 — 정확한 발행 단체명·문서명이 아직 불명확함(`docs/REFERENCES_TODO.md` 참고)
-- 위기 감지 정밀도 테스트(true positive/false positive 시나리오 세트) — 논의는 했지만 아직 실행 안 함
-- 멀티턴 eval set 구성 + noise 측정 (idea-triage-skill에서 쓴 방법론 재사용)
+- **1티어(공공기관 매뉴얼·RCT로 검증된 자료) 추가 조사해서 스킬 보강** — Rogers/Gillon을 걷어낸 자리를 채울, SAMHSA/NHS/WHO급 신뢰도를 가진 자료 탐색
+- 위기 감지 정밀도 테스트(true positive/false positive 시나리오 세트) — 논의는 했지만 아직 실행 안 함. 시나리오 설계·채점 방법론은 `docs/EVAL_RESOURCES.md`의 VERA-MH/C-SSRS 항목 참고
+- 멀티턴 eval set 구성 + noise 측정 (idea-triage-skill에서 쓴 방법론 재사용) — 채점 rubric은 `docs/EVAL_RESOURCES.md`의 BLRI/MITI/CTRS 항목 참고
 - 실제 상담 경험자(친구) 테스트 — 계획만 세워둔 상태
