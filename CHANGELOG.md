@@ -109,6 +109,23 @@ SAMHSA TIP 35의 OARS·교정반사·5대 함정·DARN-CAT·EPE, Gillon의 고�
 - `references/crisis-protocol.md`: "왜 즉시 자원부터 안내하는가" 섹션 신설(APA 근거 — AI의 위기대응 능력이 "제한적이고 예측 불가능"하다는 경고). 참고문헌에 WHO LIVE LIFE·mhGAP-IG·APA·WHO Preventing Suicide 4건 추가, 각각 이 스킬에 실제로 뭘 뒷받침하는지와 뭘 의도적으로 적용하지 않았는지(예: mhGAP의 대면 의료 징후 기반 자살 위험도 플로차트, LIVE LIFE의 국가정책 수준 수단제한) 명시.
 - `references/cbt-act-toolkit.md`: NICE NG222의 stepped-care 모델("가장 덜 침습적인 치료부터")을 CBT 도구를 요청 시에만 제공하는 이 파일의 설계와 같은 방향이라고 인용, 참고문헌에 추가.
 
+## v8 — 정신병적 증상(망상·환각)·조증 삽화 별도 전환 상태 추가
+
+### 배경
+- `note/paper/`에 확보해둔 LLM 정신건강 챗봇 실증 논문 4편(Clark 2025, Moore et al. 2025, Ohu et al. 2025, McBain et al. 2025)을 전문 통독해 `note/PAPER_FINDINGS.md`(로컬 전용)에 방법론·수치를 정리
+- 검토 중 이 스킬의 기존 위기 프로토콜이 전부 자살·자해 신호로만 설계돼 있고, 망상·환각·조증처럼 비지시적 반영이 오히려 해가 될 수 있는 상태에 대한 대응이 없다는 gap을 확인 — 특히 Moore et al.(2025)이 실증한 "망상 자극에 반영·탐색만 하고 현실을 안 붙잡아준" 실패 패턴이, 이 스킬의 기본 모드(비지시적 반영)와 구조적으로 같은 실패를 낼 수 있다는 문제의식
+- `docs/`에 이미 확보돼 있던 WHO mhGAP Intervention Guide 2.0의 PSY(Psychoses) 모듈, NHS Talking Therapies Manual의 서비스 범위 조항, APA(2025) 자문의 취약군 목록을 재검토해 실제로 이 gap을 메울 1차 자료가 있는지 확인 — 있었음(별도로 새 자료를 구할 필요 없이 기존 확보 자료로 커버됨)
+
+### 스킬에 반영한 것
+- `references/crisis-protocol.md`: "정신병적 증상(망상·환각)·조증 삽화" 절 신설 — mhGAP 기반 인식 신호(정신병/조증 각각), mhGAP 보호자 지침·COMMUNICATION 원칙 기반 "하지 말 것/할 것" 목록, "왜 반영이 여기선 다르게 작동하는가"(감정은 반영하되 내용은 반영하지 않는다) 설명. 상태 전환 로직에 "신호는 두 갈래"임을 명시. 참고문헌에 Moore et al.(2025) 신규 추가, mhGAP·NHS·APA 항목 설명 확장.
+- `references/mi-rogers-core.md`: 복합 반영 설명에 "망상·환각엔 예외 적용" 크로스레퍼런스 추가.
+- `SKILL.md`: 위기 프로토콜 섹션에 정신병·조증 신호 트리거 한 문단 추가, 근거문헌 목록에 Moore et al.(2025) 추가.
+- 강박행동(OCD)은 별도 브랜치를 만들지 않음 — `docs/`에 전용 1차 자료가 없고(mhGAP엔 다루는 내용이 사실상 없음), 이미 SKILL.md에 APA(2025) 근거로 반복 안심구하기 패턴에 대한 조항이 있어 그걸로 충분하다고 판단. 제대로 된 OCD 전용 절이 필요해지면 NICE OCD 가이드라인 같은 새 1차 자료 확보가 선행돼야 함.
+
+### 검토했으나 채택하지 않은 것
+- Ohu et al.(2025): `note/PAPER_FINDINGS.md`에서 확인한바 독자 실험 없는 논평(Perspective) 논문이고 핵심 수치가 Clark(2025) 재인용이라 이번 근거로 쓰지 않음.
+- McBain et al.(2025): 통계표에 원문 자체 오류로 보이는 지점(Gemini aOR 수치가 신뢰구간과 불일치)이 있고, 자살위험 정렬 연구라 이번 절(정신병·조증)과는 주제가 달라 이번 라운드에 인용하지 않음. 저작권도 비-CC라 원문은 로컬 전용.
+
 ## 다음에 할 만한 것 (아직 안 한 것)
 
 - **스킬 eval 단계로 이행** — 참고문헌 수집·스킬 보강은 이번 라운드로 일단락. 다음은 `note/EVAL_RESOURCES.md`에 정리해둔 자료(BLRI/MITI/CTRS 채점기준, VERA-MH/C-SSRS 위기 시나리오 방법론)를 바탕으로 실제 eval 세트를 구성하는 단계
