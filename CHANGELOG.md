@@ -1,7 +1,5 @@
 # Changelog — counseling-companion
 
-이 프로젝트는 claude.ai 대화 중 4번의 개정을 거쳤다. git 커밋/태그(`v1`~`v4`)로 그 과정을 그대로 복원해뒀다. `git log -p`, `git diff v1 v4` 등으로 실제 변경 내용을 볼 수 있다.
-
 ## v1 — 최초 생성
 **커밋**: `33e8c8f`
 
@@ -148,4 +146,3 @@ SAMHSA TIP 35의 OARS·교정반사·5대 함정·DARN-CAT·EPE, Gillon의 고�
 - **스킬 eval 단계로 이행** — 참고문헌 수집·스킬 보강은 이번 라운드로 일단락. 다음은 `note/EVAL_RESOURCES.md`에 정리해둔 자료(BLRI/MITI/CTRS 채점기준, VERA-MH/C-SSRS 위기 시나리오 방법론)를 바탕으로 실제 eval 세트를 구성하는 단계
 - 위기 감지 정밀도 테스트(true positive/false positive 시나리오 세트)
 - 멀티턴 eval set 구성 + noise 측정 (idea-triage-skill에서 쓴 방법론 재사용)
-- 실제 상담 경험자(친구) 테스트 — 계획만 세워둔 상태
