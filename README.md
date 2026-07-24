@@ -68,4 +68,4 @@
 
 ## 라이선스
 
-[MIT License](LICENSE) — 자유롭게 쓰고, 고치고, 다시 배포해도 돼요. 다만 위 "시작하기 전에" 안내는 그대로 유지해주세요.
+[MIT License](LICENSE)
