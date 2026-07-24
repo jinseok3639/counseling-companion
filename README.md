@@ -21,7 +21,7 @@ references/mi-rogers-core.md    — 비지시적 상담 심화 기법 (OARS, 5�
 references/cbt-act-toolkit.md   — 사용자가 요청할 때만 쓰는 구조화된 도구 (CBT/ACT)
 references/crisis-protocol.md   — 위기 신호 감지 시 전환되는 위기모드 전체 프로토콜
 docs/                            — 근거 원문 자료(PDF→md 변환, git 추적 안 됨 — .gitignore 참고)
-note/                            — 조사·검토 기록(참고문헌 체크리스트, eval 자료 조사, 논문 정리 등)
+note/                            — 조사·검토 기록(참고문헌 체크리스트, eval 자료 조사, 논문 정리 등, git 추적 안 됨 — .gitignore 참고)
 ```
 
 ## 이어서 작업하기 (Claude Code CLI)
